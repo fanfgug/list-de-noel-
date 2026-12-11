@@ -62,11 +62,10 @@ const CADEAUX = [
     "id": "birkenstock-naples",
     "cat": "Chaussures",
     "size": "40",
-    "ref": "ASOS 153922690",
-    "title": "Mocassins Birkenstock Naples",
-    "link": "https://www.asos.com/fr/birkenstock/birkenstock-naples-mocassins-en-daim-enveloppants-carafe/prd/210022027",
+    "title": "Mocassins Birkenstock Naples en daim taupe",
+    "link": "https://www.asos.com/fr/prd/210898274",
     "why": "Des pantoufles déguisées en chaussures chic. Je triche, et j'assume.",
-    "photo": "birkenstock-naples.jpg",
+    "photo": "https://images.asos-media.com/products/birkenstock-naples-mocassin-en-daim-couleur-taupe/210898274-1-taupe?$n_640w$&wid=634&fit=constrain",
     "ordre": 6
   },
   {
@@ -171,5 +170,25 @@ const CADEAUX = [
     "why": "Un damier caramel tout doux : je suis un mouton, et je suis un jeu d'échecs.",
     "photo": "columbia-sherpa-helvetia.jpg",
     "ordre": 16
+  },
+  {
+    "id": "pyjama-rayures-bleues",
+    "cat": "Pyjamas",
+    "size": "40",
+    "title": "Pyjama en coton à rayures bleues – ASOS Design",
+    "link": "https://www.asos.com/fr/prd/211383744",
+    "why": "Je ne dors pas, je fais une sieste de luxe en tenue de capitaine de yacht.",
+    "photo": "https://images.asos-media.com/products/asos-design-ensemble-de-pyjama-en-coton-tisse-avec-chemise-a-manches-longues-et-pantalon-large-a-rayures-bleues/211383744-1-bluestripe?$n_640w$&wid=634&fit=constrain",
+    "ordre": 17
+  },
+  {
+    "id": "pyjama-vichy-vert",
+    "cat": "Pyjamas",
+    "size": "40",
+    "title": "Pyjama oversize vichy vert – Daisy Street",
+    "link": "https://www.asos.com/fr/prd/211521699",
+    "why": "Un pique-nique, mais au lit. Et sans fourmis.",
+    "photo": "https://images.asos-media.com/products/daisy-street-pyjama-chemise-oversize-et-pantalon-a-rayures-vichy-vertes-contrastantes/211521699-1-green?$n_640w$&wid=634&fit=constrain",
+    "ordre": 18
   }
 ];
