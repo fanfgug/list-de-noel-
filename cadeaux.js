@@ -238,5 +238,16 @@ const CADEAUX = [
     "why": "Du cuir chocolat : le seul chocolat que je peux porter tous les jours sans culpabiliser.",
     "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/1c7fc53e4a1842cc851f6de5a1b6ef12",
     "ordre": 22
+  },
+  {
+    "id": "maje-milpli-clutch",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 225,
+    "title": "Mini clutch Milpli en cuir craquelé bordeaux – Maje",
+    "link": "https://www.galerieslafayette.com/p/milpli+mini+clutch+en+cuir+craquele-maje/2013134539495/140",
+    "why": "Bordeaux, comme ma liste. Je ne suis pas obsédée, je suis cohérente.",
+    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/d0e656a52ff344d899f11624e63a4389",
+    "ordre": 23
   }
 ];
