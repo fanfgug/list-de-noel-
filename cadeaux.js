@@ -276,11 +276,11 @@ const CADEAUX = [
     "id": "natnin-milo",
     "pour": "thibaud",
     "cat": "Sacs",
-    "title": "Sac à main Milo rouge – Nat & Nin",
-    "link": "https://www.galerieslafayette.com/p/sac+a+main+milo+-nat+nin/2013166556882/401",
-    "why": "Un sac rouge, c'est comme un rouge à lèvres : ça règle tout.",
-    "note": "Épuisé en ligne en rouge pour l'instant : vérifier en magasin ou sur le site de Nat & Nin.",
-    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/media/images/hp_mod_166/hp_mod_166556882/sku_sr_166577940/202607060911/sac_a_main_milo-1.jpg",
+    "price": 165,
+    "title": "Sac à main Milo ébène – Nat & Nin",
+    "link": "https://www.galerieslafayette.com/p/sac+a+main+milo+-nat+nin/2013166556882/4039",
+    "why": "Noir ébène : élégant, mystérieux, et il va avec absolument tout. Comme moi.",
+    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/media/images/hp_mod_166/hp_mod_166556882/sku_sr_166569725/202607060911/sac_a_main_milo-1.jpg",
     "ordre": 26
   }
 ];
