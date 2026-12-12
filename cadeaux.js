@@ -260,5 +260,16 @@ const CADEAUX = [
     "why": "Encore du bordeaux. À ce stade, ce n'est plus une couleur, c'est une signature.",
     "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/ca3b9eb48e6743dd8bcae32a3b7af7f3",
     "ordre": 24
+  },
+  {
+    "id": "liujo-riccy",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 139,
+    "title": "Sac porté épaule Riccy petit format marron foncé – Liu Jo",
+    "link": "https://www.galerieslafayette.com/p/sac+porte+epaule+riccy+format+petit-liu+jo/2013273388707/285",
+    "why": "Petit sac, grandes ambitions : un rouge à lèvres, mes clés, et toute ma confiance en moi.",
+    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/142ada35924d45bbbfcf54dfac366035",
+    "ordre": 25
   }
 ];
