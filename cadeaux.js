@@ -351,5 +351,16 @@ const CADEAUX = [
       "note": "Existe aussi en 50 ml, moins cher.",
       "photo": "diptyque-eau-papier.jpg",
       "ordre": 32
+  },
+  {
+    "id": "olend-dumpling-bag",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 90,
+    "title": "Dumpling Bag noir – Olend",
+    "link": "https://www.olend.net/products/dumpling-bag?variant=53532784558415",
+    "why": "Un sac qui s'appelle « raviolis ». Évidemment que je le veux.",
+    "photo": "https://cdn.shopify.com/s/files/1/0554/6043/0018/files/Olendecommerce16_d6e5e145-06c0-47db-998f-e05f09ebada5.jpg?v=1746802678",
+    "ordre": 33
   }
 ];
