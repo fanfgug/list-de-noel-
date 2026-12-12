@@ -192,5 +192,27 @@ const CADEAUX = [
     "why": "Un pique-nique, mais au lit. Et sans fourmis.",
     "photo": "https://images.asos-media.com/products/daisy-street-pyjama-chemise-oversize-et-pantalon-a-rayures-vichy-vertes-contrastantes/211521699-1-green?$n_640w$&wid=634&fit=constrain",
     "ordre": 18
+  },
+  {
+    "id": "hanyul-pads-yuja",
+    "cat": "Beauté",
+    "price": 33.9,
+    "title": "Pads tonifiants au yuja – HANYUL",
+    "link": "https://mapetitecoree.com/collections/vitamin-c/products/hanyul-moonlight-yuja-vita-tone-up-apple-zone-pad",
+    "why": "De la vraie skincare coréenne : je veux briller, mais seulement d'éclat.",
+    "note": "Expédié depuis la Corée : à commander vite pour Noël.",
+    "photo": "hanyul-pads-yuja.jpg",
+    "ordre": 19
+  },
+  {
+    "id": "hanyul-masque-yuja",
+    "cat": "Beauté",
+    "price": 29.9,
+    "title": "Masque de nuit au yuja 70 ml – HANYUL",
+    "link": "https://mapetitecoree.com/collections/hanyul",
+    "why": "Je dors, et pendant ce temps ma peau bosse. Enfin quelqu'un qui fait des heures sup.",
+    "note": "Le lien ouvre la page HANYUL : choisir « HANYUL Yuja Sleeping Mask 70ml ». Expédié depuis la Corée.",
+    "photo": "hanyul-masque-yuja.jpg",
+    "ordre": 20
   }
 ];
