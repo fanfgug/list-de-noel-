@@ -373,5 +373,16 @@ const CADEAUX = [
     "why": "Marron, avec des clous : douce, mais pas trop. Exactement moi.",
     "photo": "https://www.parfois.com/dw/image/v2/BBKR_PRD/on/demandware.static/-/Sites-parfois-master-catalog/default/dwe7160cb0/images/hi-res/271/54/254783_BN_2y.jpg?sw=800",
     "ordre": 34
+  },
+  {
+    "id": "asos-mules-penny-croco",
+    "pour": "thibaud",
+    "cat": "Chaussures",
+    "size": "40",
+    "title": "Mules mocassins penny bordeaux effet croco – ASOS Design",
+    "link": "https://www.asos.com/fr/prd/210872366",
+    "why": "Bordeaux et croco : chic à l'avant, pratique à l'arrière. Le mulet de la chaussure.",
+    "photo": "https://images.asos-media.com/products/asos-design-mules-mocassins-penny-bordeaux-effet-croco/210872366-1-burgundycroc?$n_640w$&wid=634&fit=constrain",
+    "ordre": 35
   }
 ];
