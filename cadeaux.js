@@ -384,5 +384,16 @@ const CADEAUX = [
     "why": "Bordeaux et croco : chic à l'avant, pratique à l'arrière. Le mulet de la chaussure.",
     "photo": "https://images.asos-media.com/products/asos-design-mules-mocassins-penny-bordeaux-effet-croco/210872366-1-burgundycroc?$n_640w$&wid=634&fit=constrain",
     "ordre": 35
+  },
+  {
+    "id": "veromoda-veste-ceinturee",
+    "pour": "thibaud",
+    "cat": "Vestes & gilets",
+    "size": "40",
+    "title": "Veste courte ceinturée noire col V – Vero Moda Aware",
+    "link": "https://www.asos.com/fr/prd/211881398",
+    "why": "Une veste noire ceinturée : la tenue officielle de « j'ai tout sous contrôle ».",
+    "photo": "https://images.asos-media.com/products/vero-moda-aware-veste-courte-ceinturee-a-epaules-tombantes-et-col-v-noire/211881398-1-black1?$n_640w$&wid=634&fit=constrain",
+    "ordre": 36
   }
 ];
