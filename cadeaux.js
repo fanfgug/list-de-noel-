@@ -395,5 +395,16 @@ const CADEAUX = [
     "why": "Une veste noire ceinturée : la tenue officielle de « j'ai tout sous contrôle ».",
     "photo": "https://images.asos-media.com/products/vero-moda-aware-veste-courte-ceinturee-a-epaules-tombantes-et-col-v-noire/211881398-1-black1?$n_640w$&wid=634&fit=constrain",
     "ordre": 36
+  },
+  {
+    "id": "topshop-blazer-franges",
+    "pour": "thibaud",
+    "cat": "Blazers",
+    "size": "40",
+    "title": "Blazer à franges beige – Topshop",
+    "link": "https://www.asos.com/fr/prd/211979459",
+    "why": "Un blazer sérieux, mais avec des franges. Business le jour, cowgirl le soir.",
+    "photo": "https://images.asos-media.com/products/topshop-blazer-a-franges-beige/211979459-1-beige?$n_640w$&wid=634&fit=constrain",
+    "ordre": 37
   }
 ];
