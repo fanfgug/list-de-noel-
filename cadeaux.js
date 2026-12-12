@@ -173,6 +173,7 @@ const CADEAUX = [
   },
   {
     "id": "pyjama-rayures-bleues",
+    "pour": "thibaud",
     "cat": "Pyjamas",
     "size": "40",
     "title": "Pyjama en coton à rayures bleues – ASOS Design",
@@ -183,6 +184,7 @@ const CADEAUX = [
   },
   {
     "id": "pyjama-vichy-vert",
+    "pour": "thibaud",
     "cat": "Pyjamas",
     "size": "40",
     "title": "Pyjama oversize vichy vert – Daisy Street",
