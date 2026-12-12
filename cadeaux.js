@@ -282,5 +282,16 @@ const CADEAUX = [
     "why": "Noir ébène : élégant, mystérieux, et il va avec absolument tout. Comme moi.",
     "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/media/images/hp_mod_166/hp_mod_166556882/sku_sr_166569725/202607060911/sac_a_main_milo-1.jpg",
     "ordre": 26
+  },
+  {
+    "id": "bobbies-noto-tonka",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 345,
+    "title": "Sac à main Noto en cuir Tonka – Bobbies",
+    "link": "https://www.bobbies.com/fr/4000785732-noto-tonka-3663902794278.html",
+    "why": "Épaule ou bandoulière, il s'adapte. Moi aussi, tant qu'il est marron.",
+    "photo": "https://images.bobbies.com/M24/L-M24WO-NOT09/2304/NOTO-Tonka-037037-SITE-caa20bbc.jpg?vcache=1792591895",
+    "ordre": 27
   }
 ];
