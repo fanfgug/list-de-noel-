@@ -195,6 +195,7 @@ const CADEAUX = [
   },
   {
     "id": "hanyul-pads-yuja",
+    "pour": "thibaud",
     "cat": "Beauté",
     "price": 33.9,
     "title": "Pads tonifiants au yuja – HANYUL",
@@ -206,6 +207,7 @@ const CADEAUX = [
   },
   {
     "id": "hanyul-masque-yuja",
+    "pour": "thibaud",
     "cat": "Beauté",
     "price": 29.9,
     "title": "Masque de nuit au yuja 70 ml – HANYUL",
@@ -214,5 +216,16 @@ const CADEAUX = [
     "note": "Le lien ouvre la page HANYUL : choisir « HANYUL Yuja Sleeping Mask 70ml ». Expédié depuis la Corée.",
     "photo": "hanyul-masque-yuja.jpg",
     "ordre": 20
+  },
+  {
+    "id": "bershka-jean-barrel",
+    "pour": "thibaud",
+    "cat": "Bas",
+    "size": "40",
+    "title": "Jean court jambe barrel bleu – Bershka",
+    "link": "https://www.asos.com/fr/prd/211546823",
+    "why": "Une jambe en tonneau, mais une silhouette de star. Le paradoxe me va bien.",
+    "photo": "https://images.asos-media.com/products/bershka-jean-court-a-jambe-barrel-bleu/211546823-1-blue?$n_640w$&wid=634&fit=constrain",
+    "ordre": 21
   }
 ];
