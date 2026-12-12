@@ -249,5 +249,16 @@ const CADEAUX = [
     "why": "Bordeaux, comme ma liste. Je ne suis pas obsédée, je suis cohérente.",
     "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/d0e656a52ff344d899f11624e63a4389",
     "ordre": 23
+  },
+  {
+    "id": "lancaster-suave-ace",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 165,
+    "title": "Sac à main Suave Ace bordeaux foncé – Lancaster",
+    "link": "https://www.galerieslafayette.com/p/suave+ace-sac+a+main+suave+refente+de+cuir-lancaster/92701048/3501",
+    "why": "Encore du bordeaux. À ce stade, ce n'est plus une couleur, c'est une signature.",
+    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/ca3b9eb48e6743dd8bcae32a3b7af7f3",
+    "ordre": 24
   }
 ];
