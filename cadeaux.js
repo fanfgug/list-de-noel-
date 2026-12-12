@@ -293,5 +293,63 @@ const CADEAUX = [
     "why": "Épaule ou bandoulière, il s'adapte. Moi aussi, tant qu'il est marron.",
     "photo": "https://images.bobbies.com/M24/L-M24WO-NOT09/2304/NOTO-Tonka-037037-SITE-caa20bbc.jpg?vcache=1792591895",
     "ordre": 27
+  },
+  {
+      "id": "rituals-brume-jing",
+      "pour": "thibaud",
+      "cat": "Sommeil",
+      "price": 22.9,
+      "title": "Brume d'oreiller The Ritual of Jing – Rituals",
+      "link": "https://www.rituals.com/fr-fr/the-ritual-of-jing-night-pillow-body-mist-1119996.html",
+      "why": "Trois pschitts sur l'oreiller et je m'endors comme une princesse zen. Enfin, en théorie.",
+      "photo": "https://www.rituals.com/assets/1119996/packshot/product:Square?fmt=webp-alpha&resMode=sharp2",
+      "ordre": 28
+  },
+  {
+      "id": "sunday-magnesium",
+      "pour": "thibaud",
+      "cat": "Sommeil",
+      "price": 7.9,
+      "title": "Spray huile de magnésium Zechstein 200 ml – Sunday Natural",
+      "link": "https://www.sunday.de/fr/huile-magnesium-zechstein-chlorure-magnesium.html",
+      "why": "Un spray qui détend les muscles : moins cher qu'un masseur, et il ne parle pas.",
+      "photo": "https://media.sunday-natural.com/media/catalog/product/3/6/3613_huile-magnesium-zechstein-chlorure-magnesium_product-main-thumbnail-1_1751541195.png?png=1",
+      "ordre": 29
+  },
+  {
+      "id": "nfd-pyjama-chocolat",
+      "pour": "thibaud",
+      "cat": "Pyjamas",
+      "size": "UK 12 (FR 40)",
+      "title": "Pyjama rayé chocolat à nœuds – Never Fully Dressed",
+      "link": "https://www.neverfullydressed.com/products/chocolate-stripe-pyjama-set",
+      "why": "Rayures chocolat, nœuds bleus, volants : je dors, mais avec un concept.",
+      "note": "Site anglais, environ 59 £ (prix vu chez des revendeurs). Taille UK 12 = FR 40.",
+      "photo": "nfd-pyjama-chocolat.jpg",
+      "ordre": 30
+  },
+  {
+      "id": "sleeper-pyjama-menthe",
+      "pour": "thibaud",
+      "cat": "Pyjamas",
+      "size": "M",
+      "title": "Pyjama Party à plumes vert menthe – Sleeper",
+      "link": "https://www.libertylondon.com/uk/party-pyjama-set-000746034.html",
+      "why": "Un pyjama avec des plumes. Je ne vais pas me coucher, je fais une entrée.",
+      "note": "Chez Liberty London (site anglais), en promo à 145 £ au lieu de 245 £ : vérifier que la taille est dispo.",
+      "photo": "sleeper-pyjama-menthe.jpg",
+      "ordre": 31
+  },
+  {
+      "id": "diptyque-eau-papier",
+      "pour": "thibaud",
+      "cat": "Parfum",
+      "price": 145,
+      "title": "L'Eau Papier, eau de toilette 100 ml – Diptyque",
+      "link": "https://diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-papier-papier100",
+      "why": "Une odeur de papier et de musc blanc : je sens la clean girl, même quand ma chambre ne l'est pas.",
+      "note": "Existe aussi en 50 ml, moins cher.",
+      "photo": "diptyque-eau-papier.jpg",
+      "ordre": 32
   }
 ];
