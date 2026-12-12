@@ -29,6 +29,9 @@ h1{font:400 clamp(42px,11vw,60px)/1 "Pinyon Script",cursive;color:var(--bx);marg
 .stats{display:flex;justify-content:center;gap:16px;margin-top:8px;font-size:14px;color:var(--muted)}
 .stats b{color:var(--bx);font:700 18px "Cormorant Garamond",serif;margin-right:3px}
 .stk{position:absolute;width:64px;right:-14px;top:-18px;transform:rotate(10deg);filter:drop-shadow(0 6px 8px rgba(30,0,8,.45))}
+.tabs{display:flex;gap:6px;background:rgba(251,246,238,.12);border-radius:99px;padding:4px;margin:0 0 12px}
+.tab{flex:1;border:0;background:transparent;color:var(--paper);border-radius:99px;min-height:40px;font:600 italic 17px "Cormorant Garamond",serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--paper);color:var(--bx)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;border:1.5px solid var(--paper);background:transparent;color:var(--paper);border-radius:99px;padding:0 15px;min-height:38px;font:600 italic 16px "Cormorant Garamond",serif;cursor:pointer}
@@ -105,6 +108,7 @@ label{display:block;font:600 italic 16px "Cormorant Garamond",serif;margin:10px 
   </div>
 </header>
 
+<div class="tabs" id="tabs"><button class="tab" data-t="papa" aria-pressed="true">Pour Papa &amp; co</button><button class="tab" data-t="thibaud" aria-pressed="false">Pour Thibaud</button></div>
 <div class="chips" id="chips"></div>
 <div class="tools">
   <select id="sort" aria-label="Trier">
@@ -132,16 +136,22 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const hasP=n=>n!=null&&n!==''&&!isNaN(n);
 const eur=n=>hasP(n)?Number(n).toLocaleString('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0}):'';
-let cat='Tout',openId=null;
+let cat='Tout',openId=null,tab='papa';
+const INTRO={papa:'Cette liste est uniquement pour Stéphane Guggino et ses collaborateurs : pas de risque de doublon de cadeaux. Touche un cadeau pour voir le détail et le commander.',thibaud:'Cette partie est pour Thibaud. Touche un cadeau pour voir le détail et le commander.'};
+const pour=i=>i.pour||'papa';
 function render(){
-  const cats=['Tout',...new Set(ITEMS.map(i=>i.cat).filter(Boolean))];
+  const mine=ITEMS.filter(i=>pour(i)===tab);
+  $('tabs').querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tab));
+  $('intro').textContent=INTRO[tab];
+  const cats=['Tout',...new Set(mine.map(i=>i.cat).filter(Boolean))];
+  if(!cats.includes(cat))cat='Tout';
   $('chips').innerHTML=cats.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join('');
-  let list=ITEMS.filter(i=>cat==='Tout'||i.cat===cat);
+  let list=mine.filter(i=>cat==='Tout'||i.cat===cat);
   const s=$('sort').value,pa=i=>hasP(i.price)?+i.price:Infinity,pd=i=>hasP(i.price)?+i.price:-1;
   list.sort(s==='asc'?(a,b)=>pa(a)-pa(b):s==='desc'?(a,b)=>pd(b)-pd(a):s==='new'?(a,b)=>b.at-a.at:(a,b)=>a.at-b.at);
   $('grid').innerHTML=list.map(i=>`<button class="item" data-open="${esc(i.id)}"><div class="ph"><img src="${i.src}" alt="" loading="lazy"></div>
     <div class="tx"><h3>${esc(i.title)}</h3>${hasP(i.price)||i.size?`<div class="pr">${eur(i.price)}${hasP(i.price)&&i.size?' · ':''}${i.size?'T. '+esc(i.size):''}</div>`:''}</div></button>`).join('');
-  $('stats').innerHTML=`<span><b>${ITEMS.length}</b>idées</span>`;
+  $('stats').innerHTML=`<span><b>${mine.length}</b>idées</span>`;
 }
 function openDet(id){const i=ITEMS.find(x=>x.id===id);if(!i)return;openId=id;
   $('det').innerHTML=`<button class="x" data-close aria-label="Fermer">×</button>
@@ -154,6 +164,7 @@ function openDet(id){const i=ITEMS.find(x=>x.id===id);if(!i)return;openId=id;
 const close=()=>{$('detOv').classList.remove('on');openId=null};
 $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;render()}});
 $('sort').addEventListener('change',render);
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;cat='Tout';render()}});
 $('grid').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openDet(b.dataset.open)});
 $('det').addEventListener('click',e=>{if(e.target.closest('[data-close]'))close()});
 $('detOv').addEventListener('click',e=>{if(e.target.id==='detOv')close()});
