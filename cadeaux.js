@@ -227,5 +227,16 @@ const CADEAUX = [
     "why": "Une jambe en tonneau, mais une silhouette de star. Le paradoxe me va bien.",
     "photo": "https://images.asos-media.com/products/bershka-jean-court-a-jambe-barrel-bleu/211546823-1-blue?$n_640w$&wid=634&fit=constrain",
     "ordre": 21
+  },
+  {
+    "id": "bash-sac-june",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 350,
+    "title": "Sac bourse June S en cuir chocolat – Ba&sh",
+    "link": "https://www.galerieslafayette.com/p/sac+a+main+bourse+june+s+en+cuir-ba+sh/2013130252477/168",
+    "why": "Du cuir chocolat : le seul chocolat que je peux porter tous les jours sans culpabiliser.",
+    "photo": "https://static.galerieslafayette.com/cdn-cgi/image/width=640,quality=85,format=auto,fit=pad,background=white/SOURCE/1c7fc53e4a1842cc851f6de5a1b6ef12",
+    "ordre": 22
   }
 ];
