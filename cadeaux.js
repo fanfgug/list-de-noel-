@@ -406,5 +406,16 @@ const CADEAUX = [
     "why": "Un blazer sérieux, mais avec des franges. Business le jour, cowgirl le soir.",
     "photo": "https://images.asos-media.com/products/topshop-blazer-a-franges-beige/211979459-1-beige?$n_640w$&wid=634&fit=constrain",
     "ordre": 37
+    },
+  {
+    "id": "jwpei-ellie-denim",
+    "pour": "thibaud",
+    "cat": "Sacs",
+    "price": 137,
+    "title": "Sac Ellie en denim vintage brodé teckel – JW PEI",
+    "link": "https://www.jwpei.fr/products/ellie-embroidery-metal-ring-embellished-top-handle-bag-vintage-blue-denim?variant=46529195016342",
+    "why": "Un sac avec un teckel brodé dessus. Je n'ai même pas besoin d'argumenter.",
+    "photo": "https://www.jwpei.fr/cdn/shop/files/1789983301274-x80sbwz2dun.jpg",
+    "ordre": 38
   }
 ];
