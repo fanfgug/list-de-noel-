@@ -463,5 +463,17 @@ const CADEAUX = [
     "why": "Une marinière jaune soleil : même en décembre, je reste en vacances.",
     "photo": "https://cdn.shopify.com/s/files/1/0825/0658/0248/files/Marinieremancheslongues-Jaunesoleiletecru-zoomrayuresetiquette.png?v=1796132203",
     "ordre": 42
+    },
+  {
+    "id": "bleumonjules-mariniere-classique",
+    "pour": "thibaud",
+    "cat": "Hauts",
+    "price": 75,
+    "size": "M",
+    "title": "La Marinière classique – Bleu Mon Jules",
+    "link": "https://bleumonjules.com/products/t-shirt-maniniere?variant=57505241563518",
+    "why": "Une marinière de plus ? Je ne vois pas où est le problème.",
+    "photo": "https://cdn.shopify.com/s/files/1/0825/0658/0248/files/bleu-mon-jules-mariniere-broderie-rouge-etiquette-voilier-detail.png?v=1780480282",
+    "ordre": 43
   }
 ];
