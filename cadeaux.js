@@ -428,5 +428,16 @@ const CADEAUX = [
     "why": "Des chaussons avec de la fourrure. Mes pieds ont froid, et mes pieds méritent mieux.",
     "photo": "jomix-chaussons.jpg",
     "ordre": 39
+    },
+  {
+    "id": "guyarns-chaussons-damier",
+    "pour": "thibaud",
+    "cat": "Chaussures",
+    "size": "41",
+    "title": "Chaussons à damier vert – Guyarns",
+    "link": "https://www.amazon.fr/dp/B0DB222LQS",
+    "why": "Un damier vert aux pieds : je joue aux échecs avec mon canapé, et je gagne.",
+    "photo": "guyarns-chaussons-damier.jpg",
+    "ordre": 40
   }
 ];
