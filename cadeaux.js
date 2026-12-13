@@ -439,5 +439,17 @@ const CADEAUX = [
     "why": "Un damier vert aux pieds : je joue aux échecs avec mon canapé, et je gagne.",
     "photo": "guyarns-chaussons-damier.jpg",
     "ordre": 40
+    },
+  {
+    "id": "calzedonia-chaussons-leopard",
+    "pour": "thibaud",
+    "cat": "Chaussures",
+    "price": 19,
+    "size": "41",
+    "title": "Chaussons antidérapants imprimé animal – Calzedonia",
+    "link": "https://www.calzedonia.com/fr/product/chaussons_antiderapants-DC0664.html?dwvar_DC0664_Z_COL_CALZ=794D",
+    "why": "Léopard et antidérapants : féline, mais je ne tombe jamais.",
+    "photo": "https://production-eu03-calzedonia.demandware.net/on/demandware.static/-/Sites-CAL_EC_COM/default/dw18c9540e/images/DC0664794D-M.jpeg",
+    "ordre": 41
   }
 ];
