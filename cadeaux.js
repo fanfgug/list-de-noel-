@@ -451,5 +451,17 @@ const CADEAUX = [
     "why": "Léopard et antidérapants : féline, mais je ne tombe jamais.",
     "photo": "https://production-eu03-calzedonia.demandware.net/on/demandware.static/-/Sites-CAL_EC_COM/default/dw18c9540e/images/DC0664794D-M.jpeg",
     "ordre": 41
+    },
+  {
+    "id": "bleumonjules-mariniere-jaune",
+    "pour": "thibaud",
+    "cat": "Hauts",
+    "price": 70,
+    "size": "M",
+    "title": "Marinière jaune soleil et écru – Bleu Mon Jules",
+    "link": "https://bleumonjules.com/products/la-mariniere-jaune-soleil-et-ecru?variant=58605897941374",
+    "why": "Une marinière jaune soleil : même en décembre, je reste en vacances.",
+    "photo": "https://cdn.shopify.com/s/files/1/0825/0658/0248/files/Marinieremancheslongues-Jaunesoleiletecru-zoomrayuresetiquette.png?v=1796132203",
+    "ordre": 42
   }
 ];
