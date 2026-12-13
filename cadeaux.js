@@ -417,5 +417,16 @@ const CADEAUX = [
     "why": "Un sac avec un teckel brodé dessus. Je n'ai même pas besoin d'argumenter.",
     "photo": "https://www.jwpei.fr/cdn/shop/files/1789983301274-x80sbwz2dun.jpg",
     "ordre": 38
+    },
+  {
+    "id": "jomix-chaussons",
+    "pour": "thibaud",
+    "cat": "Chaussures",
+    "size": "41",
+    "title": "Chaussons fourrés camel – JOMIX",
+    "link": "https://www.amazon.fr/dp/B0BRCVTRPD",
+    "why": "Des chaussons avec de la fourrure. Mes pieds ont froid, et mes pieds méritent mieux.",
+    "photo": "jomix-chaussons.jpg",
+    "ordre": 39
   }
 ];
